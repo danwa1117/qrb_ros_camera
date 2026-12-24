@@ -374,10 +374,10 @@ colcon build --packages-up-to qrb_camera
 colcon test --packages-select qrb_camera --return-code-on-test-failure
 colcon test-result --verbose
 
-# IQ9 / QMMF: select only its backend and the common ROS node.
+# QMMF: select only its backend and the common ROS node.
 colcon build --packages-up-to qrb_ros_camera camera_backend_qmmf
 
-# IQ10 / QCarCam: select only its backend and the common ROS node.
+# QCarCam: select only its backend and the common ROS node.
 colcon build --packages-up-to qrb_ros_camera camera_backend_qcarcam
 ```
 
